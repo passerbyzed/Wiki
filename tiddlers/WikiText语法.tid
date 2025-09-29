@@ -1,11 +1,13 @@
 created: 20250924102912009
-modified: 20250924124837598
+creator: yifuzhou
+modified: 20250929090650242
+modifier: yifuzhou
 tags: wiki WikiText 语法 基础知识 TiddlyWiki教程
 title: WikiText语法
 
 Http链接：[[百度一下|http://www.baidu.com]]
 
-笔记链接：[[Index]]
+笔记链接：[[筛选器]]
 
 图片：[img[(实际图片链接)]]
 
