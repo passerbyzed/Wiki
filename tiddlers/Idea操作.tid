@@ -1,0 +1,11 @@
+created: 20251013110550120
+creator: yifuzhou
+modified: 20251013110953996
+modifier: yifuzhou
+tags: 工作技能 工具使用
+title: Idea操作
+
+!!全局替换
+ctrl+shift+r
+
+（场景：替换jakarta和javax）
